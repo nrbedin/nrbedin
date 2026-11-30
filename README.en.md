@@ -36,6 +36,35 @@ production support.
   flutter_modular, and tests at every layer
 - CI/CD with GitHub Actions, Codemagic and Shorebird
 
+### AI in my workflow
+
+I use AI (Claude Code) in my day-to-day development, while the architecture
+and the decisions stay mine. AI speeds up implementation, review and
+documentation; what goes into the code follows the rules I defined and
+passes the tests.
+
+One example, on a self-service app in production:
+
+- **Architecture and business rules reference**, which I structured: stack,
+  module organization, the layers of each feature, builds per flavor,
+  environment and payment gateway, the business rules of each flow (from
+  customer identification to payment and sale recovery), API, code
+  standards, tests and known pitfalls.
+- **Specification for a redesign of every screen**: conventions, what must
+  not change (business rules, state, payment and peripheral integrations),
+  the design system foundation (tokens, typography, scales and performance
+  rules for modest hardware), the screen pattern, the components, the spec
+  of each screen and dialog, and a layout testing strategy across many
+  screen formats, from POS terminals to kiosks, in light and dark themes.
+- Both documents change together with the code and act as **context and
+  contract for the AI**: every task starts from the written rule, and the
+  redesign touched only the presentation layer, with tests that fail if a
+  screen breaks.
+
+I also automated technical documentation: a knowledge base synced as
+versioned Markdown, an in-house MCP server used by customer support AI
+agents, and AI content review on pull requests.
+
 ### Tech
 
 | Area | |
@@ -46,7 +75,7 @@ production support.
 | **DevOps and observability** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Codemagic](https://img.shields.io/badge/Codemagic-F45E3F?style=flat-square&logo=codemagic&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![OpenObserve](https://img.shields.io/badge/OpenObserve-5A67D8?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
 | **Hardware and IoT** | ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white) ![Bluetooth LE](https://img.shields.io/badge/Bluetooth%20LE-0082FC?style=flat-square&logo=bluetooth&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![UART](https://img.shields.io/badge/UART-4A5568?style=flat-square) ![JNI/C](https://img.shields.io/badge/JNI/C-A8B9CC?style=flat-square) |
 | **Computer vision** | ![ML Kit](https://img.shields.io/badge/ML%20Kit-4285F4?style=flat-square) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) |
-| **Applied AI and automation** | ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Google Drive API](https://img.shields.io/badge/Google%20Drive%20API-4285F4?style=flat-square&logo=googledrive&logoColor=white) ![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?style=flat-square&logo=docusaurus&logoColor=white) |
+| **Applied AI and automation** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Google Drive API](https://img.shields.io/badge/Google%20Drive%20API-4285F4?style=flat-square&logo=googledrive&logoColor=white) ![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?style=flat-square&logo=docusaurus&logoColor=white) |
 
 **Payments and POS:** TEF · POS · Smart POS · Pix · Stone SDK · PagSeguro
 PlugPag · Fiserv CliSiTef/mSiTef · Clover SDK · Elgin · acquirer

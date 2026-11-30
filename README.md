@@ -37,6 +37,36 @@ em produção.
   flutter_modular, e testes em todas as camadas
 - CI/CD com GitHub Actions, Codemagic e Shorebird
 
+### IA no desenvolvimento
+
+Uso IA (Claude Code) no meu dia a dia de desenvolvimento, com a arquitetura e
+as decisões sob minha responsabilidade. A IA acelera a implementação, a
+revisão e a documentação; o que entra no código segue as regras que eu
+defini e passa pelos testes.
+
+Um exemplo, num app de autoatendimento em produção:
+
+- **Referência de arquitetura e regras de negócio**, que eu estruturei:
+  stack, organização dos módulos, camadas de cada feature, build por
+  flavor, ambiente e gateway de pagamento, as regras de negócio de cada
+  fluxo (da identificação do cliente ao pagamento e à recuperação de
+  venda), API, padrões de código, testes e pontos de atenção.
+- **Especificação de um redesign de todas as telas**: convenções, o que não
+  pode mudar (regras de negócio, estado, integrações de pagamento e
+  periféricos), a base do design system (tokens, tipografia, escalas e
+  regras de performance para hardware modesto), o padrão de tela, os
+  componentes, a especificação de cada tela e diálogo, e a estratégia de
+  testes de layout em vários formatos de tela, de POS a totens, no tema
+  claro e no escuro.
+- Os dois documentos mudam junto com o código e servem de **contexto e
+  contrato para a IA**: cada tarefa parte da regra escrita, e o redesign
+  mexeu só na camada de apresentação, com testes que falham se uma tela
+  quebrar.
+
+Também automatizei a documentação técnica: base de conhecimento
+sincronizada em Markdown versionado, servidor MCP próprio consumido por
+agentes de IA de suporte e revisão de conteúdo por IA nos pull requests.
+
 ### Tecnologias
 
 | Área | |
@@ -47,7 +77,7 @@ em produção.
 | **DevOps e observabilidade** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Codemagic](https://img.shields.io/badge/Codemagic-F45E3F?style=flat-square&logo=codemagic&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![OpenObserve](https://img.shields.io/badge/OpenObserve-5A67D8?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
 | **Hardware e IoT** | ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white) ![Bluetooth LE](https://img.shields.io/badge/Bluetooth%20LE-0082FC?style=flat-square&logo=bluetooth&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![UART](https://img.shields.io/badge/UART-4A5568?style=flat-square) ![JNI/C](https://img.shields.io/badge/JNI/C-A8B9CC?style=flat-square) |
 | **Visão computacional** | ![ML Kit](https://img.shields.io/badge/ML%20Kit-4285F4?style=flat-square) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) |
-| **IA aplicada e automação** | ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Google Drive API](https://img.shields.io/badge/Google%20Drive%20API-4285F4?style=flat-square&logo=googledrive&logoColor=white) ![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?style=flat-square&logo=docusaurus&logoColor=white) |
+| **IA aplicada e automação** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Google Drive API](https://img.shields.io/badge/Google%20Drive%20API-4285F4?style=flat-square&logo=googledrive&logoColor=white) ![Docusaurus](https://img.shields.io/badge/Docusaurus-3ECC5F?style=flat-square&logo=docusaurus&logoColor=white) |
 
 **Pagamentos e POS:** TEF · PDV · Smart POS · Pix · Stone SDK · PagSeguro
 PlugPag · Fiserv CliSiTef/mSiTef · Clover SDK · Elgin · homologação com
